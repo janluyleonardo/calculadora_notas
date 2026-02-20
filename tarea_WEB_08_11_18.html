@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <title>Ejemplo de JavaScript</title>
+       <meta charset="UTF-8">
+	   <link rel="stylesheet" href="estilos.css">
+</head>
+
+
+<body>
+<h4><marquee> Solucion de taller virtual, de programacion WEB Janluy Moreno y Yeferson Chaparro</marquee></h4>
+<center><div id="general">
+    <h1><script>
+          function cargar(Notas)
+          {
+              var f;
+              for(f=1;f<Notas.length;f++)
+             {
+                  var v;
+                  v=prompt('Digite su nota del corte # '+f+' sin punto decimal','');
+                  Notas[f]=parseInt(v);
+             }
+          }
+
+          function calcularNotas(Notas)
+         {
+			 var divisor=0;	
+             var promedio=0; 
+			 var total=0;
+             var f;
+             for(f=1;f<Notas.length;f++)
+             {
+                  total=total+Notas[f];
+				  
+              }
+             document.write('Listado de sus Notas<br>');
+             for(f=1;f<Notas.length;f++)
+             {
+                  document.write('Corte #'+f+' :'+Notas[f]+'<br>');
+              }
+			  divisor=Notas.length-1;
+              promedio=total/divisor;
+			 
+			  document.write('Total de sus Notas: '+total+'<br>');
+			  document.write('se dividen las notas en: '+divisor+'<br>');
+			  document.write('Total de su promedio de Notas es: '+promedio+'<br>');
+			  
+          }
+		  
+
+          var Notas;
+          Notas=new Array(4);
+          cargar(Notas);
+          calcularNotas(Notas);
+     </script></h1></br>
+	 <h2><script>
+ 
+		var num1 = Math.sqrt(25);            //cálculo de la raiz cuadrada de un número x: sqrt(x)
+		var num2 = Math.cos(30);             //cálculo del coseno de una angulo x: cos(x)
+		var num3 = Math.pow(5,2);            //cálculo de un número x elevado a y: pow(x,y)
+		var num4 = Math.max(150, 30, -200);  //cálculo del máximo de un conjunto de números: max(x,y,z,....)
+		var num5 = Math.random();            //generación de un número aleatorio entre 0 y 1
+		var num6 = Math.round(num5);         //redondeo del valor de 'num5' a entero más cercano
+		var num7 = Math.ceil(num5);          //redondeo del valor de 'num5' al entero superior
+		var num8 = Math.floor(num5);         //redondeo del valor de 'num5' al entero inferior
+		 
+document.write("Resultado al aplicar los métodos de la tabla Math : " + "<br><br>");
+document.write("Raiz cuadrada de 25 = " + num1 + "<br>" + "Coseno de 30 = " + num2 + "<br>" + "5 al cuadrado = " + num3 + "<br>" + "Máximo de 150, 30 y -200: " + num4 + "<br>" + "Nº aleatorio entre 0 y 1: " + num5 + "<br>");
+document.write("Redondeo del nº aleatorio anterior: " + num6 + "<br>" + "Redondeo del mismo nº al entero superior: " + num7 + "<br>" + "Redondeo del nº al entero anterior: " + num8 + "<br>");
+ 
+</script></h2>
+
+</div></center>
+
+</body>
+</html>
